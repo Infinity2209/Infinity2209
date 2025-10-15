@@ -1,3 +1,7 @@
+<h1 align="center">Hii 👋, I'm Ananta Nag</h1>
+<h3 align="center">A passionate Full-Stack developer from India</h3>
+
+
 # 💫 About Me:
 🔭 I’m currently working on:<br>Building and deploying scalable web applications using React.js, Node.js, and AWS services like Lambda, DynamoDB, and S3.<br><br>👯 I’m looking to collaborate on:<br>Full-stack development projects, especially those involving cloud integration, automation, or user experience enhancement.<br><br>🤝 I’m looking for help with:<br>Exploring advanced serverless architecture and optimizing performance for large-scale applications.<br><br>🌱 I’m currently learning:<br>AWS Amplify, Next.js, and AI integration in web development to enhance product scalability and intelligence.<br><br>💬 Ask me about:<br>Full-stack development, React.js, Node.js, AWS cloud services, and process optimization.<br><br>⚡ Fun fact:<br>I enjoy transforming complex technical problems into simple, elegant digital solutions—and I can lose track of time while perfecting a UI design!
 
