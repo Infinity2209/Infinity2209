@@ -18,9 +18,23 @@
 
 ---
 
+
 ## 🌐 Connect With Me
 
-<p align="left"> <a href="[https://linkedin.com/in/ananta-nag-126053263/](https://linkedin.com/in/ananta-nag-126053263/)" target="\_blank"><img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /></a> <a href="mailto\:anantanag91\@gmail.com"><img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /></a> <a href="[https://github.com/Infinity2209](https://github.com/Infinity2209)"><img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /></a> <a href="[https://anantanag.netlify.app/](https://anantanag.netlify.app/)"><img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=netlify\&logoColor=white)" /></a> </p>
+<p align="left">
+  <a href="https://linkedin.com/in/ananta-nag-126053263/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:anantanag91@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Infinity2209" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://anantanag.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
